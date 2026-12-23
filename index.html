@@ -1,0 +1,316 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ffe5f0">
+    <title>A Little Surprise for Mutek 🎀</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Pacifico&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div id="hearts"></div>
+    <div id="confetti-container"></div>
+
+    <!-- MUSIK -->
+    <audio id="bgMusic" loop>
+    <source src="assets/music/gellen.mp3" type="audio/mpeg">
+</audio>
+
+
+    <main class="container">
+
+        <!-- 1. OPENING -->
+        <section class="opening" id="opening">
+
+            <div class="sparkle">✨</div>
+
+            <div class="envelope-wrapper" id="envelope">
+                <div class="envelope">
+                    <div class="envelope-back"></div>
+                    <div class="letter-inside">💌</div>
+                    <div class="envelope-flap"></div>
+                    <div class="envelope-front"></div>
+                    <div class="envelope-heart">♥</div>
+                </div>
+            </div>
+
+            <p class="small-text">A little surprise for someone special</p>
+
+            <h1>Happy Birthday!</h1>
+            <h2>Dear, Mutek 🎀</h2>
+
+            <p class="description">
+                Ada sedikit hadiah buat kamu, walau ga seberapa tapi aku harap kamu suka ya!.
+            </p>
+
+            <button onclick="openSurprise()" class="main-button">
+                Open Your Surprise 💗
+            </button>
+
+            <p class="footer-note">Made with love, just for you ♡</p>
+
+        </section>
+
+
+        <!-- 2. BIRTHDAY PAGE -->
+        <section class="birthday-page hidden" id="birthdayPage">
+
+            <div class="decoration">🌷 🎀 🌷</div>
+
+            <p class="small-text">Today is your special day!</p>
+
+            <h1>Happy Birthday</h1>
+            <h2 class="name">Mutiara! 💗</h2>
+
+            <div class="birthday-cake">
+    <div class="candle-area">
+        <div class="flame" id="flame">🔥</div>
+        <div class="candle"></div>
+    </div>
+
+    <div class="cake-top"></div>
+    <div class="cake-body">
+        <span>♡</span>
+        <span>♡</span>
+        <span>♡</span>
+    </div>
+    <div class="cake-plate"></div>
+</div>
+
+<h3 class="candle-title" id="candleTitle">
+    Make a wish, Mutek! ✨
+</h3>
+
+<button class="main-button" id="blowButton" onclick="blowCandles()">
+    🌬️ Tiup Lilinnya!
+</button>
+            <div class="typing-card">
+                <p id="typingText"></p>
+                <span class="cursor">|</span>
+            </div>
+
+            <button onclick="showLetter()" class="main-button">
+                Open Your Letter 💌
+            </button>
+
+            <button onclick="showMemories()" class="main-button">
+    See Our Memories 📸
+</button>
+
+        </section>
+
+
+        <!-- 3. LETTER POPUP -->
+        <div class="letter-overlay hidden" id="letterOverlay">
+
+            <div class="letter-card">
+
+                <button class="close-button" onclick="closeLetter()">×</button>
+
+                <div class="letter-decoration">💗 🌸 💗</div>
+
+                <h2>Dear, Mutek ♡</h2>
+
+                <div class="letter-content">
+
+                    <p>
+                        Happy birthday, Mutekkkkk! 🎀
+                    </p>
+
+                    <p>
+                        Di hari spesial kamu ini, aku cuma mau bilang makasih udah jadi sahabat aku sampai sekarang. Makasih udah mau dengerin cerita aku, nemenin pas lagi senang maupun susah, dan tetap ada walaupun kadang kita sama-sama sibuk. Punya teman kayak kamu itu salah satu hal yang aku syukuri banget.
+                    </p>
+
+                    <p>
+                        Semoga di umur yang baru ini kamu selalu dikasih kesehatan, rezeki yang lancar, dan hati yang tenang. Semoga kerjaan, kuliah, atau apa pun yang lagi kamu usahain dimudahkan jalannya. Kalau ada yang belum tercapai, jangan berkecil hati ya, pelan-pelan aja. Tuhan pasti punya waktu yang paling pas buat kamu.
+                    </p>
+
+                    <p>
+                       Semoga kamu juga makin dewasa, makin kuat hadapi masalah, dan nggak gampang nyerah. Kalau lagi capek, istirahat dulu, jangan semuanya dipendam sendiri. Kamu bisa cerita ke aku kapan aja, aku bakal usahain ada buat kamu.
+                    </p>
+
+                    <p>
+                        Doaku, semoga Tuhan Yesus selalu memberkati, melindungi, dan menyertai setiap langkah kamu. Semoga hidup kamu dipenuhi sukacita dan damai sejahtera, dan kamu bisa jadi berkat buat orang-orang di sekitar kamu.
+                    </p>
+
+                    <p>
+                       Semoga persahabatan kita awet terus ya, sampai nanti kita udah punya kehidupan masing-masing pun tetap bisa ketemu, ngobrol, dan ketawa bareng kayak biasanya.
+
+                    <p>
+                        Semoga hal-hal baik selalu menemukan
+                        jalannya ke kamu. Semoga banyak alasan
+                        untuk tersenyum, banyak kesempatan indah,
+                        dan banyak cerita baru yang bisa kita
+                        kenang bersama.
+                    </p>
+
+                    <p>
+                        Pokoknya jangan berubah ya mutek, tetap jadi mutek yang aku kenal!
+                    </p>
+
+                    <p class="letter-ending">
+                        Once again, happy birthday and God Bless you!<br>
+                        From shintul imoet! 💗
+                    </p>
+
+                </div>
+
+                <div class="letter-decoration">Made with love ♡</div>
+
+            </div>
+
+        </div>
+
+
+        <!-- 4. MEMORY GALLERY -->
+       
+<!-- MEMORY SLIDESHOW -->
+<section class="memories-page hidden" id="memoriesPage">
+
+    <div class="gallery-heading">
+        <span>✿ ─────── ✿</span>
+        <p class="small-text">A little piece of our story</p>
+        <h1>Our Memories</h1>
+        <p class="gallery-subtitle">
+            Every picture has a story, and every story is special. ♡
+        </p>
+    </div>
+
+    <div class="slideshow-container">
+
+        <div class="slide-counter" id="slideCounter">
+            01 / 03
+        </div>
+
+        <div class="slide-track">
+
+            <!-- FOTO 1 -->
+            <div class="memory-slide active">
+                <div class="photo-frame">
+                    <div class="photo-label">A little moment ♡</div>
+                    <img src="assets/mutek1.jpeg" alt="Kenangan pertama bersama Mutek">
+                    <div class="photo-date">SPECIAL MEMORY ✨</div>
+                </div>
+
+                <div class="slide-caption">
+                    <span>01 — OUR STORY</span>
+                    <h2>Jalanan Gatsu.</h2>
+                    <p>
+                        Cuma foto di kaca pinggir jalanan gatsu, tapi nanti pasti jadi salah satu momen yang paling bikin kangen.
+                    </p>
+                </div>
+            </div>
+
+            <!-- FOTO 2 -->
+            <div class="memory-slide">
+                <div class="photo-frame">
+                    <div class="photo-label">YOU & ME🎀</div>
+                    <img src="assets/mutek2.jpeg" alt="Kenangan kedua bersama Mutek">
+                    <div class="photo-date">SPECIAL MEMORY ✨</div>
+                </div>
+
+                <div class="slide-caption">
+                    <span>02 — OUR STORY</span>
+                    <h2>Partner in every silly pose.</h2>
+                    <p>
+                        Dari bibir monyong sampai ketawa gak jelas, semuanya lebih seru kalau bareng kamu. Makasih udah jadi teman yang bikin aku bebas jadi diri sendiri, Mutek.
+                    </p>
+                </div>
+            </div>
+
+            <!-- FOTO 3 -->
+            <div class="memory-slide">
+                <div class="photo-frame">
+                    <div class="photo-label">Bestie tersayang aku 💗</div>
+                    <img src="assets/mutek3.jpeg" alt="Kenangan ketiga bersama Mutek">
+                    <div class="photo-date">SPECIAL MEMORY ✨</div>
+                </div>
+
+                <div class="slide-caption">
+                    <span>03 — OUR STORY</span>
+                    <h2>Happy birthday, my favorite bestie.</h2>
+                    <p>
+                       Kirim love buanyak buat kamu yang paling aku sayang. Semoga Tuhan Yesus selalu memberkati langkahmu, mengabulkan doa-doa baikmu, dan semoga kita terus bareng di cerita-cerita selanjutnya. 🤍
+                </div>
+            </div>
+
+        </div>
+
+        <div class="slide-navigation">
+            <button class="slide-arrow" onclick="changeSlide(-1)">
+                ❮
+            </button>
+
+            <div class="slide-dots">
+                <button class="dot active" onclick="goToSlide(0)" aria-label="Foto 1"></button>
+                <button class="dot" onclick="goToSlide(1)" aria-label="Foto 2"></button>
+                <button class="dot" onclick="goToSlide(2)" aria-label="Foto 3"></button>
+            </div>
+
+            <button class="slide-arrow" onclick="changeSlide(1)">
+                ❯
+            </button>
+        </div>
+
+    </div>
+
+    <div class="gallery-ending">
+        <span>♡</span>
+        <p>
+            "The best memories are made with the people
+            who make us smile."
+        </p>
+        <span>♡</span>
+    </div>
+
+    <button onclick="showFinal()" class="main-button">
+        One Last Thing 💌
+    </button>
+
+</section>
+
+
+
+        <!-- 5. FINAL PAGE -->
+        <section class="final-page hidden" id="finalPage">
+
+            <div class="final-gift">🎁</div>
+
+            <p class="small-text">A little wish for you</p>
+
+            <h1>Once Again,</h1>
+
+            <h2>Happy Birthday, Mutek!</h2>
+
+            <div class="big-heart">💗</div>
+
+            <p class="final-message">
+                Semoga tahun ini menjadi salah satu
+                bab paling indah dalam hidupmu.
+                Keep shining, Mutiara!
+            </p>
+
+            <h3>Love you, bestie! ♡</h3>
+
+            <p class="footer-note">
+                This little website is made just for you.
+            </p>
+
+            <button onclick="replay()" class="main-button">
+                Replay Surprise ↻
+            </button>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
